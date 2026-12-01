@@ -46,14 +46,11 @@ I am awesome
 
 ## Course Portfolio
 
-<details>
-<summary><strong>Course 1: Networking I</strong></summary>
 
 | Lab / Project | Description | Status | Link |
 |---|---|---|---|
 | Doing Fancy Stuff | We did so much fancy stull | ✅ Complete | [View Live Page](https://laurenceghealy-lgtm.github.io/laurenceghealy-lgtm/IpAddressBinaryCounterV2.html) |
 
-</details>
 
 <details>
 <summary><strong>Course 2: Computer & Security Essentials</strong></summary>
