@@ -51,7 +51,7 @@ I am awesome
 
 | Lab / Project | Description | Status | Link |
 |---|---|---|---|
-| Doing Fancy Stuff | We did so much fancy stull | ✅ Complete | — |
+| Doing Fancy Stuff | We did so much fancy stull | ✅ Complete | [Project](Router.pkt) |
 
 </details>
 
