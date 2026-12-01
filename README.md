@@ -40,7 +40,7 @@ I am awesome
 
 | Certification | Issuer | Verify | Badge |
 |---|---|---|---|
-| CompTIA A+ | CompTIA | — | — |
+| CompTIA A+ | CompTIA | — | <img width="1024" height="1024" alt="50&#39;s retro space slo" src="https://github.com/user-attachments/assets/a49c4eb8-48b7-4dc6-8220-d6d5de308669" /> |
 
 ---
 
