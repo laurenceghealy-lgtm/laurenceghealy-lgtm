@@ -51,7 +51,7 @@ I am awesome
 
 | Lab / Project | Description | Status | Link |
 |---|---|---|---|
-| Doing Fancy Stuff | We did so much fancy stull | ✅ Complete | [Project](IpAddressBinaryCounterV2.html) |
+| Doing Fancy Stuff | We did so much fancy stull | ✅ Complete | [View Live Page](https://laurenceghealy-lgtm.github.io/laurenceghealy-lgtm/IpAddressBinaryCounterV2.html) |
 
 </details>
 
