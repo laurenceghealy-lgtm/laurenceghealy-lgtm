@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://github.com/laurenceghealy-lgtm.png" width="150" style="border-radius:50%;border:4px solid #2da44e"/>
+<img src="Me on a unicorm.png" width="150" style="border-radius:50%;border:4px solid #2da44e"/>
 
 # Hi there, I'm Laurence G Healy
 
