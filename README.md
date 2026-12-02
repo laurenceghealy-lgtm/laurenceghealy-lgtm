@@ -49,7 +49,7 @@ I am awesome
 
 | Lab / Project | Description | Status | Link |
 |---|---|---|---|
-| Doing Fancy Stuff | We did so much fancy stull | ✅ Complete | [View Live Page](https://laurenceghealy-lgtm.github.io/laurenceghealy-lgtm/ipcounterv3) |
+| Doing Fancy Stuff | We did so much fancy stull | ✅ Complete | [View Live Page](https://laurenceghealy-lgtm.github.io/laurenceghealy-lgtm/ipcounterv3.html) |
 
 
 <details>
