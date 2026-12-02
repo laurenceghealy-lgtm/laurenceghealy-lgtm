@@ -52,42 +52,8 @@ I am awesome
 | Lab / Project | Description | Status | Link |
 |---|---|---|---|
 | Doing Fancy Stuff | We did so much fancy stull | ✅ Complete | [View Live Page](https://laurenceghealy-lgtm.github.io/laurenceghealy-lgtm/ipcounterv3.html) |
+| Packet Tracer File | We made a Router | ✅ Complete | [Packet tracer file](Router.pkt) |
 
-
-<details>
-<summary><strong>Course 2: Computer & Security Essentials</strong></summary>
-
-*No labs added yet.*
-
-</details>
-
-<details>
-<summary><strong>Course 3: Operating Systems I</strong></summary>
-
-*No labs added yet.*
-
-</details>
-
-<details>
-<summary><strong>Course 4: Security I</strong></summary>
-
-*No labs added yet.*
-
-</details>
-
-<details>
-<summary><strong>Course 5: Server I</strong></summary>
-
-*No labs added yet.*
-
-</details>
-
-<details>
-<summary><strong>Course 6: Networking & Security I</strong></summary>
-
-*No labs added yet.*
-
-</details>
 
 ---
 
