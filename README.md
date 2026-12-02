@@ -41,7 +41,7 @@ I am awesome
 | Certification | Issuer | Verify | Badge |
 |---|---|---|---|
 | SecurityX | CompTIA | [Verify](https://www.credly.com/badges/28c1e689-c015-4ce1-8c80-54302187f686/public_url) | <img src="securityx.png" width="150" style="border-radius:50%;border:4px solid #2da44e"/> |
-| CySA+ |  badge | [Verify](https://www.credly.com/badges/2a47ffbe-eeee-4653-8a59-31696d81717a/public_url) | — |
+| CySA+ |  badge | [Verify](https://www.credly.com/badges/2a47ffbe-eeee-4653-8a59-31696d81717a/public_url) | <img src="comptia-cysa-ce-certification.png" width="150" style="border-radius:50%;border:4px solid #2da44e"/> |
 | CoolGuy| MyCC | - | - | 
 
 ---
