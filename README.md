@@ -1,8 +1,8 @@
 <div align="center">
 
-  <h1>Project &amp; Network Hub</h1>
+  <h1>Project Hub</h1>
   <p>
-    Welcome to the central portal. Select a destination below to navigate to one of our dedicated subdomains.
+    
   </p>
 
   <br />
@@ -24,7 +24,7 @@
     <p>
       <small>
         Hosted on <a href="https://pages.github.com/">GitHub Pages</a> &bull; 
-        <a href="https://github.com/yourusername/your-repo">View Source Repository</a>
+        <a href="https://github.com/laurenceghealy-lgtm/laurenceghealy-lgtm">View Source Repository</a>
       </small>
     </p>
   </footer>
