@@ -1,11 +1,8 @@
 <div align="center">
 
   <h1>Project Hub</h1>
-  <p>
-    
-  </p>
 
-  <br />
+  <br>
 
   <!-- Subdomain Navigation Grid (Pure HTML Table for GitHub & Pages Compatibility) -->
   <table width="100%" border="0" cellspacing="12" cellpadding="16">
@@ -17,8 +14,8 @@
      </tr>
   </table>
 
-  <br />
-  <hr />
+  <br>
+  <hr>
 
   <footer>
     <p>
