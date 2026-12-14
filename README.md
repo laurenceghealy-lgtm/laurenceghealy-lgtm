@@ -23,7 +23,7 @@
   <footer>
     <p>
       <small>
-        Hosted on <a href="https://pages.github.com/">GitHub Pages</a> &bull; 
+        Hosted on <a href="https://laurenceghealy-lgtm.github.io/laurenceghealy-lgtm/">GitHub Pages</a> &bull; 
         <a href="https://github.com/laurenceghealy-lgtm/laurenceghealy-lgtm">View Source Repository</a>
       </small>
     </p>
