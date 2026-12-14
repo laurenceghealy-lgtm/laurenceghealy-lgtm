@@ -8,7 +8,6 @@
 
 *IT Professional*
 
-[![GITHUB](https://img.shields.io/badge/GITHUB-%40laurenceghealy-lgtm-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/laurenceghealy-lgtm) [![EMAIL](https://img.shields.io/badge/EMAIL-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:laurence.g.healy@gmail.com)
 
 </div>
 
@@ -40,7 +39,7 @@ I am awesome
 |---|---|---|---|
 | SecurityX | CompTIA | [Verify](https://www.credly.com/badges/28c1e689-c015-4ce1-8c80-54302187f686/public_url) | <img src="securityx.png" width="150" style="border-radius:50%;border:4px solid #2da44e"/> |
 | CySA+ |  badge | [Verify](https://www.credly.com/badges/2a47ffbe-eeee-4653-8a59-31696d81717a/public_url) | <img src="comptia-cysa-ce-certification.png" width="150" style="border-radius:50%;border:4px solid #2da44e"/> |
-| CoolGuy| MyCC | - | - | 
+
 
 ---
 <div align="center">
